@@ -12,11 +12,6 @@ npx create-next-app@latest . --yes --skip-install
 3. no deployment tasks. focus only on local development
 4. focus only on design and functionlaity tasks
 -----
-## Planning & Task Management
-
-  - https://github.com/snarktank/ai-dev-tasks
------
-
 ## Design implementation.
 
 1.  use frontend skill by claude
